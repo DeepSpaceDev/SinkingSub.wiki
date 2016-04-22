@@ -1,0 +1,14 @@
+List of all used Technologies:
+- Client/Server Communication:
+  - [Websockets](https://www.w3.org/TR/websockets/)
+  - [RFC6455 Protocol](http://tools.ietf.org/html/rfc6455)
+- For web version:
+  - [Javascript](https://www.w3.org/standards/techs/js/)
+  - [HTML](https://www.w3.org/html/)
+  - [CSS](https://www.w3.org/Style/CSS/)
+  - [Webcomponets](http://webcomponents.org/) ([Polymer](https://www.polymer-project.org/1.0/))
+  - [Websockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket)
+- For Backend server:
+  - [Python](https://www.python.org/)
+  - [TCP Server](http://www.tornadoweb.org/en/stable/tcpserver.html)
+- Android (maybe future support)
