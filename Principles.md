@@ -33,4 +33,4 @@ Principles:
   
   - Log (+ Chat)
   - Show / Hide own ships
-  - ( (comming soon) All 500 points player get's kamikaze mission which can destroy in range of 3x3 blocks)
+  - ( (coming soon) All 500 points player get's kamikaze mission which can destroy in range of 3x3 blocks)
