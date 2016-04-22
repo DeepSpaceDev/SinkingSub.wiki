@@ -1,4 +1,5 @@
 ### Design ideas:
+- Menu: the sun orientates itself to her current position
 - divide all shots per tick random over the whole tick
 
 ### Design prototypes:
