@@ -9,7 +9,7 @@ Principles:
 - In-Game (preparation):
   - max player count (p): 20
   - playing time (t): (by default) 3 mins
-  - pitch metrics (m): `Math.pow(p, 1/1,1) + 10`
+  - pitch metrics (m): `Math.pow(p, 1/1.1) + 10`
   - sub (blocks b) (24b) / player:
     - 1x (4 * 1) (4b)
     - 2x (3 * 1) (6b)
