@@ -19,7 +19,7 @@ Principles:
   - 30 seconds placing time for subs (server 35 secs, for tolerance), accepting with OK
   
 - In-Game (principles):
-  - Firing rate (f): (((m² / (t * 60)) / p(active)) * ((b(remaining) * (s / s(active))) / 24) // Shot per player per sec
+  - Firing rate (f): (((m² / (t * 60)) / p(active)) * ((b(remaining) * (p / p(active))) / 24) // Shot per player per sec
   - shot latency: 1 / f (round to whole seconds)
   - shot hit sub: Instant reload
   - Own sub was hit: 5 seconds idle
